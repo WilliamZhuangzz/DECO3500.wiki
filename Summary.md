@@ -18,3 +18,6 @@ https://onlinelibrary.wiley.com/doi/full/10.1002/hbe2.240
 
 Peever, N., Vella, K., Johnson, D., Ploderer, B., Klarkowski, M., & Mitchell, J. (2017). Understanding initial experiences with Mindmax, a mHealth app that draws on shared interests in sports and video games. Proceedings of the 29th Australian Conference on Computer-Human Interaction, 438–442.                  
 https://doi.org/10.1145/3152771.3156152
+
+Kaufmann, R., & Buckner, M. M. (2019). Revisiting "power in the classroom": exploring online learning and motivation to study course content. Interactive Learning Environments, 27(3), 402–409.                                     
+https://doi.org/10.1080/10494820.2018.1481104
