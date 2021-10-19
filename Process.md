@@ -69,3 +69,13 @@ In the page layout part, the overall page layout is very concise. Most users can
 
 # 7.Develop Prototype
 Fix more technical issues, update functions based on the user test and evaluation. Combine functions together.
+
+With further user testing and prototype improvement, we adjusted part of the design of the medium-fidelity prototype to make each function more concise and effective. In the final prototype, we decided to display our final proposal on a web page.
+In the home page, we retained most of the functions of the medium-fidelity prototype, and it designed a page for clicking "Join Room" and "Schedule Room". It allows users to enter a room number to join any created room. When the user clicks "Schedule Room", a new page will also be displayed. The user can select room type and schedule time to reserve a room, and then click "Confirm" to complete the reservation.
+![](https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/d3.png)
+
+In the create room page, it allows users to choose sports type and sports goal. Based on the feedback of user testing, we simplified the page, users no longer intuitively see the specific sports type and time, but click and drag to select the content of the list.
+![](https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/d2.png)
+
+In the room page, we implemented some functions and simplified the page again. Users can communicate with other users through send message, and can choose to enter full screen to enter the immersive study or sports environment. And click "Create A New Room" to create another room.
+![](https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/d3.png)
