@@ -16,5 +16,5 @@ https://files.eric.ed.gov/fulltext/EJ1249342.pdf
 Chakraborty, Pinaki, et al. "Opinion of students on online education during the COVID‐19 pandemic." Human Behavior and Emerging Technologies 3.3 (2021): 357-365.                                                                                                                                                                                                                 
 https://onlinelibrary.wiley.com/doi/full/10.1002/hbe2.240
 
-Peever, N., Vella, K., Johnson, D., Ploderer, B., Klarkowski, M., & Mitchell, J. (2017). Understanding initial experiences with Mindmax, a mHealth app that draws on shared interests in sports and video games. Proceedings of the 29th Australian Conference on Computer-Human Interaction, 438–442. 
+Peever, N., Vella, K., Johnson, D., Ploderer, B., Klarkowski, M., & Mitchell, J. (2017). Understanding initial experiences with Mindmax, a mHealth app that draws on shared interests in sports and video games. Proceedings of the 29th Australian Conference on Computer-Human Interaction, 438–442.                  
 https://doi.org/10.1145/3152771.3156152
