@@ -7,9 +7,12 @@ Grimmie, Willie, and Eshaan Patel. "Fondren Library Study Room Allocation." The 
 
 Logasa, Hannah. "Some Phases of Library-Study-Room Management." The School Review 24.5 (1916): 352-358. https://www.journals.uchicago.edu/doi/pdf/10.1086/436614
 
-Sun, Anna, and Xiufang Chen. "Online education and its effective practice: A research review." Journal of Information Technology Education 15 (2016). https://hagamoshistoria.pe/uploads/file/OnlineEducationAndEffectivePractice.pdf
+Sun, Anna, and Xiufang Chen. "Online education and its effective practice: A research review." Journal of Information Technology Education 15 (2016).  
+https://hagamoshistoria.pe/uploads/file/OnlineEducationAndEffectivePractice.pdf
 
-Saltz, Jeffrey, and Robert Heckman. "Using Structured Pair Activities in a Distributed Online Breakout Room." Online Learning 24.1 (2020): 227-244. https://files.eric.ed.gov/fulltext/EJ1249342.pdf
+Saltz, Jeffrey, and Robert Heckman. "Using Structured Pair Activities in a Distributed Online Breakout Room." Online Learning 24.1 (2020): 227-244.                                         
+https://files.eric.ed.gov/fulltext/EJ1249342.pdf
 
-Chakraborty, Pinaki, et al. "Opinion of students on online education during the COVID‐19 pandemic." Human Behavior and Emerging Technologies 3.3 (2021): 357-365.         https://onlinelibrary.wiley.com/doi/full/10.1002/hbe2.240
+Chakraborty, Pinaki, et al. "Opinion of students on online education during the COVID‐19 pandemic." Human Behavior and Emerging Technologies 3.3 (2021): 357-365. 
+https://onlinelibrary.wiley.com/doi/full/10.1002/hbe2.240
 
