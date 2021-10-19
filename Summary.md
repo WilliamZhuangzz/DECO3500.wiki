@@ -13,6 +13,6 @@ https://hagamoshistoria.pe/uploads/file/OnlineEducationAndEffectivePractice.pdf
 Saltz, Jeffrey, and Robert Heckman. "Using Structured Pair Activities in a Distributed Online Breakout Room." Online Learning 24.1 (2020): 227-244.                                         
 https://files.eric.ed.gov/fulltext/EJ1249342.pdf
 
-Chakraborty, Pinaki, et al. "Opinion of students on online education during the COVID‐19 pandemic." Human Behavior and Emerging Technologies 3.3 (2021): 357-365. 
+Chakraborty, Pinaki, et al. "Opinion of students on online education during the COVID‐19 pandemic." Human Behavior and Emerging Technologies 3.3 (2021): 357-365.                                                                                                                                                                                                                 
 https://onlinelibrary.wiley.com/doi/full/10.1002/hbe2.240
 
