@@ -6,21 +6,21 @@ intrinsic,  or  engaging  in  behaviour  as  it  is inherently  enjoyable,  and 
 Therefore, we found that COVID-19 pandemic changed the way of communication all over the world. Because of the "social distance" requirement, students have to stay at home to take online classes and do exercise alone. Lacking of atmosphere of learning and doing exercise affected the efficiency and motivation of students. Students need to have the environment and atmosphere to reconnect with their peers and friends. The domain is mainly formed by three parts: university students, online self-learning, online exercise.
 
 # 2.User Research & Questionnaires
-Questionnaire about sports
+## Questionnaire about sports
 ![](https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/q1.png)
 ![](https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/q2.png)
-Questionnaire about study
+## Questionnaire about study
 ![](https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/q3.png)
 ![](https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/q4.png)
 
-Interview
+## Interview
 ![](https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/i1.png)
 ![](https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/i2.png)
 
 # 3. Low-fi Prototype
-Task flow
+## Task flow
 ![](https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/tf.png)
-Low-fi prototype
+## Low-fi prototype
 ![](https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/lf1.png)
 ![](https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/lf2.png)
 
@@ -33,5 +33,7 @@ In this paper, the author made a questionnaire over 358 students with average ag
 Computer network technology can also be used to give publicity to sports education. Universities can give publicity to the excellent game results earned by their student athletes or promulgate recent sports plans on websites. The propaganda publicity by universities can encourage students to do sports activities and set these excellent athletes as examples for them to enhance their sports scores. As a consequence, students can still strengthen their body and become healthier, even though they cannot get high sports scores.
 Under the influence of education informatization, the sports education thought, teaching idea is changing. Modern sports teaching is focusing on the exchange of information much more between teachers and students, also students and students , instead of simple knowledge transfer. Through the increase of information exchange to improve the quality and quantity of students’ knowledge. Via this kind of information transmission and exchange, to replace the previous ‘dominance of teacher and student-centered theory’. Make sports teaching presents a harmonious situation and break the traditional education ideas and education concepts, the sports teaching presents a new vitality. Under the guidance of this kind of new education ideas, teaching presents a variety of communication, such as one-way communication, two-way communication, multidirectional communication and integrated communication, promotes the sports teaching reform and the achieving of the informatization implementation of sports teaching.
 
-5.High-fi Prototype
+# 5.High-fi Prototype
 Link:https://invis.io/9S11QUPRN4YG#/458649143_Page1
+
+# 6.User Test & Evaluation
