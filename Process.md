@@ -1,4 +1,5 @@
 1.Literature Research & Ideation
+
 Motivating Engagement with Apps
 Self-determination  theory  (SDT)  addresses  what  energizes  and
 motivates people  [18].  The  theory  defines two  distinct types  of
