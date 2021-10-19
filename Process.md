@@ -78,4 +78,5 @@ In the create room page, it allows users to choose sports type and sports goal. 
 ![](https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/d2.png)
 
 In the room page, we implemented some functions and simplified the page again. Users can communicate with other users through send message, and can choose to enter full screen to enter the immersive study or sports environment. And click "Create A New Room" to create another room.
+
 ![](https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/d1.png)
