@@ -1,9 +1,9 @@
-1.Literature Research & Ideation
+# 1.Literature Research & Ideation
 
 Self-determination  theory  (SDT)  addresses  what  energizes  and motivates people.  The  theory  defines two  distinct types  of motivation  - 
 intrinsic,  or  engaging  in  behaviour  as  it  is inherently  enjoyable,  and  extrinsic,  which  is  behaviour motivated by a consequence separate to the activity. Intrinsic rewards  are  a  powerful  and  natural  motivator  as  they  engage people on  an  emotional  level.  Intrinsically  motivated tasks  also achieve  a  healthier  mental  state  than  doing  tasks  for  extrinsic reasons. Social  connectedness  can  also  encourage  participation  in  an activity. This concept is well known in social psychology as the psychological  sense  of  community,  defined  as  a  ‘feeling  that members  have  of  belonging,  a  feeling  that  members  matter  to one another and to the group, and a shared faith that members needs will be met through their commitment to be together. Mobile phones have been shown to create, facilitate and enhance social  connectedness.  Other  technologies,  such  as  social networking sites, have extended upon traditional social support communities and a number of online social technologies have been  successfully  used  in  treatment  of  mental  illness, particularly  when  combining  online  therapy  with  peer interactions and clinician support. Furthermore,  involvement  with  sports  and  sport organisations  is  associated  with  increased  levels  of  social connectedness, and some video games can produce a sense of belonging through shared passions.
 
-2.User Research & Questionnaires
+# 2.User Research & Questionnaires
 Questionnaire about sports
 ![](https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/q1.png)
 ![](https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/q2.png)
@@ -15,13 +15,14 @@ Interview
 ![](https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/i1.png)
 ![](https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/i2.png)
 
-3. Low-fi Prototype
+# 3. Low-fi Prototype
 Task flow
 ![](https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/tf.png)
 Low-fi prototype
 Link:https://invis.io/9S11QUPRN4YG#/458649143_Page1
 
-4. Evaluation & Research
+# 4. Evaluation & Research
+
 There are lots of applications which are similar with our low-fi prototype. However, they only focus on study or sports, not TO combine both of them. In this way, we compared our application with them. We found that we need to upgrade our function, such as video, which is a way for students to see each other. Another inspiration is to create a chat box, that is a tool to help students chat with each other and social with others. 
 
 The paper compared the changes in PA during COVID-19 and before COVID-19. By collecting data, participants were recruited online from age 18 to 65 years old, who has a smartphone and have downloaded at least one PA app, and also a resident in the USA and understand English. The PA was measured with the International Physical Activity Questionnaire Short Form. By comparing the results, Covid-19 decrease people's PA level by 18.2%. But using a game-like PA app could help buffer the decline in several weeks.
