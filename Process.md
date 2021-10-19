@@ -7,3 +7,24 @@ intrinsic,  or  engaging  in  behaviour  as  it  is inherently  enjoyable,  and 
 Questionnaire about sports
 ![](https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/q1.png)
 ![](https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/q2.png)
+Questionnaire about study
+![](https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/q3.png)
+![](https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/q4.png)
+
+Interview
+![](https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/i1.png)
+![](https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/i2.png)
+
+3. Low-fi Prototype
+Task flow
+![](https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/tf.png)
+Low-fi prototype
+Link:https://invis.io/9S11QUPRN4YG#/458649143_Page1
+
+4. Evaluation & Research
+There are lots of applications which are similar with our low-fi prototype. However, they only focus on study or sports, not TO combine both of them. In this way, we compared our application with them. We found that we need to upgrade our function, such as video, which is a way for students to see each other. Another inspiration is to create a chat box, that is a tool to help students chat with each other and social with others. 
+
+The paper compared the changes in PA during COVID-19 and before COVID-19. By collecting data, participants were recruited online from age 18 to 65 years old, who has a smartphone and have downloaded at least one PA app, and also a resident in the USA and understand English. The PA was measured with the International Physical Activity Questionnaire Short Form. By comparing the results, Covid-19 decrease people's PA level by 18.2%. But using a game-like PA app could help buffer the decline in several weeks.
+In this paper, the author made a questionnaire over 358 students with average age of 20.09 years old in India, and the result shows that the majority of the students (65.9%) still agree that the online experience has worse experience compare to the traditional teaching experience. And most students (72.1%) feels that online tools for problem solving, programming, and designing can enrich courses.
+Computer network technology can also be used to give publicity to sports education. Universities can give publicity to the excellent game results earned by their student athletes or promulgate recent sports plans on websites. The propaganda publicity by universities can encourage students to do sports activities and set these excellent athletes as examples for them to enhance their sports scores. As a consequence, students can still strengthen their body and become healthier, even though they cannot get high sports scores.
+Under the influence of education informatization, the sports education thought, teaching idea is changing. Modern sports teaching is focusing on the exchange of information much more between teachers and students, also students and students , instead of simple knowledge transfer. Through the increase of information exchange to improve the quality and quantity of students’ knowledge. Via this kind of information transmission and exchange, to replace the previous ‘dominance of teacher and student-centered theory’. Make sports teaching presents a harmonious situation and break the traditional education ideas and education concepts, the sports teaching presents a new vitality. Under the guidance of this kind of new education ideas, teaching presents a variety of communication, such as one-way communication, two-way communication, multidirectional communication and integrated communication, promotes the sports teaching reform and the achieving of the informatization implementation of sports teaching.
