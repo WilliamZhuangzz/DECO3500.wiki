@@ -1,5 +1,4 @@
 ## Low-Fidelity Prototype
 In order to solve the study and health issues faced by students in online education, we aim to design a community that allows users to study and exercise with others online. It provides a platform that allows students to communicate and socialize. The solution follows the principle of iterative design, in the following, the process of each iterative design will be shown.
 ### Paper Prototype
-![](wikipageimages/page1.png)
-As an online community platform, each user is allowed to register/login to their own account to verify the user's identity information. When the user wants to create a new room (study/exercise), it requires the user to register and log in to the account. If the user forgets the password, it can change the password by clicking the "forgot password/ID" button and verifying by email.
+![](wikipageimages/page1.png)As an online community platform, each user is allowed to register/login to their own account to verify the user's identity information. When the user wants to create a new room (study/exercise), it requires the user to register and log in to the account. If the user forgets the password, it can change the password by clicking the "forgot password/ID" button and verifying by email.
