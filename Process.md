@@ -27,6 +27,10 @@ Therefore, we found that COVID-19 pandemic changed the way of communication all 
 # 4. Evaluation & Research
 
 There are lots of applications which are similar with our low-fi prototype. However, they only focus on study or sports, not TO combine both of them. In this way, we compared our application with them. We found that we need to upgrade our function, such as video, which is a way for students to see each other. Another inspiration is to create a chat box, that is a tool to help students chat with each other and social with others. 
+Existing applicaitons:
+![](https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/s.png)
+![](https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/s%20(2).png)
+
 
 The paper compared the changes in PA during COVID-19 and before COVID-19. By collecting data, participants were recruited online from age 18 to 65 years old, who has a smartphone and have downloaded at least one PA app, and also a resident in the USA and understand English. The PA was measured with the International Physical Activity Questionnaire Short Form. By comparing the results, Covid-19 decrease people's PA level by 18.2%. But using a game-like PA app could help buffer the decline in several weeks.
 In this paper, the author made a questionnaire over 358 students with average age of 20.09 years old in India, and the result shows that the majority of the students (65.9%) still agree that the online experience has worse experience compare to the traditional teaching experience. And most students (72.1%) feels that online tools for problem solving, programming, and designing can enrich courses.
@@ -37,3 +41,19 @@ Under the influence of education informatization, the sports education thought, 
 Link:https://invis.io/9S11QUPRN4YG#/458649143_Page1
 
 # 6.User Test & Evaluation
+We will conduct user testing on the completed web page prototype, mainly from the page function, use process and page layout to test, the purpose of which is to understand the way of thinking and operating behavior of real users. At the same time, we can also find usability problems in the design, and continuously improve the user experience through step-by-step optimization updates.
+Function test:
+• In the homepage, users cannot view and edit personal information, such as avatar, name, nickname, etc.
+• In the homepage, users can only create rooms, but cannot join and schedule rooms.
+• In the exercise room, the user can choose any friend for PK.
+• Create user logs to record the frequency and duration of user learning and exercise.
+• In the exercise room, the user will use the gaming device for games or sports, it is best to add a follow-up video part here for those users who do not have a device.
+• Add the camera function, in the exercise room, the user can choose to turn on or off the camera.
+• In the study room, users can designate friends to communicate without affecting others.
+• In the self-study room, set up a self-study room supervision mechanism or supervisor to maintain the order of the self-study room.
+• There is no return button to create room page after creating study room and exercise room.
+• The user can choose the seat when joining the study room, and the user can choose the room size when creating the room as the host.
+In the page layout part, the overall page layout is very concise. Most users can complete the test function process normally. It would be better if all the page styles of the prototype can be unified, so that the user can use it without much visual effect difference.
+
+7.Develop Prototype
+Fix more technical issues, update functions based on the user test and evaluation. Combine functions together.
