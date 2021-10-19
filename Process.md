@@ -6,5 +6,5 @@ intrinsic,  or  engaging  in  behaviour  as  it  is inherently  enjoyable,  and 
 2.User Research & Questionnaires
 Questionnaire about sports
 ![](https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/q1.png)
-https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/q2.png
+![]https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/q2.png
 
