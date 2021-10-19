@@ -5,4 +5,3 @@ intrinsic,  or  engaging  in  behaviour  as  it  is inherently  enjoyable,  and 
 
 2.User Research & Questionnaires
 
-![](https://miro.com/app/board/o9J_l1ZUX0c=/?moveToWidget=3074457363832526433&cot=14)
