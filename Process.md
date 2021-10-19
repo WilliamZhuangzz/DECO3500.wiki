@@ -21,7 +21,8 @@ Interview
 Task flow
 ![](https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/tf.png)
 Low-fi prototype
-Link:https://invis.io/9S11QUPRN4YG#/458649143_Page1
+![](https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/lf1.png)
+![](https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/lf2.png)
 
 # 4. Evaluation & Research
 
@@ -31,3 +32,6 @@ The paper compared the changes in PA during COVID-19 and before COVID-19. By col
 In this paper, the author made a questionnaire over 358 students with average age of 20.09 years old in India, and the result shows that the majority of the students (65.9%) still agree that the online experience has worse experience compare to the traditional teaching experience. And most students (72.1%) feels that online tools for problem solving, programming, and designing can enrich courses.
 Computer network technology can also be used to give publicity to sports education. Universities can give publicity to the excellent game results earned by their student athletes or promulgate recent sports plans on websites. The propaganda publicity by universities can encourage students to do sports activities and set these excellent athletes as examples for them to enhance their sports scores. As a consequence, students can still strengthen their body and become healthier, even though they cannot get high sports scores.
 Under the influence of education informatization, the sports education thought, teaching idea is changing. Modern sports teaching is focusing on the exchange of information much more between teachers and students, also students and students , instead of simple knowledge transfer. Through the increase of information exchange to improve the quality and quantity of students’ knowledge. Via this kind of information transmission and exchange, to replace the previous ‘dominance of teacher and student-centered theory’. Make sports teaching presents a harmonious situation and break the traditional education ideas and education concepts, the sports teaching presents a new vitality. Under the guidance of this kind of new education ideas, teaching presents a variety of communication, such as one-way communication, two-way communication, multidirectional communication and integrated communication, promotes the sports teaching reform and the achieving of the informatization implementation of sports teaching.
+
+5.High-fi Prototype
+Link:https://invis.io/9S11QUPRN4YG#/458649143_Page1
