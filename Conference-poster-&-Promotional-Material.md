@@ -1,4 +1,7 @@
-Conference poster:
+## Conference poster
+![](https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/E%26H_Poster.png)
 
-
-Promotional Material:
+https://github.com/WilliamZhuangzz/DECO3500/blob/main/wikipageimages/E%26H_Poster.png
+## Promotional Material
+### MiniCommunity Kick Start Video
+https://www.bilibili.com/video/BV1oQ4y1D7Jr/
