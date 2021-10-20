@@ -1,1 +1,1 @@
-## Welcome to the DECO3500 wiki!
+## Welcome to the E&H wiki!
